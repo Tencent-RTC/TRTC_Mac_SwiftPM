@@ -20,18 +20,18 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "TXLiteAVSDK_TRTC_Mac",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc_mac/13.6.0.21659/TXLiteAVSDK_TRTC_Mac.xcframework.zip",
-            checksum: "50b5aa7bc8a1fceab9c9dc1a6f057d575935a00a9e46efc9a9bdf0411dcf9f6f"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc_mac/13.7.0.21978/TXLiteAVSDK_TRTC_Mac.xcframework.zip",
+            checksum: "55ba4911c714590e2bdef15c2971baa3949b9625e5ce01906ffb834ffb3a7414"
         ),
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc_mac/13.6.0.21659/TXFFmpeg.xcframework.zip",
-            checksum: "08b869d02628d9e0f1f9124d508c0b97737b181cd98f8b4afe510fc638690681"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc_mac/13.7.0.21978/TXFFmpeg.xcframework.zip",
+            checksum: "f4240b549e283fd2eae840acd723cc561f44092f5b898b9ad6d0a2aadd31751b"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/trtc_mac/13.6.0.21659/TXSoundTouch.xcframework.zip",
-            checksum: "7223bcd5b6f9e06630154e54e17599b6f0add1e51cea19e597c097945fd70d25"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.7/trtc_mac/13.7.0.21978/TXSoundTouch.xcframework.zip",
+            checksum: "aed6b4786978015050d6bb44af1ae7be1ce8255fafe220d29ad348033c106dac"
         ),
 
         .target(
